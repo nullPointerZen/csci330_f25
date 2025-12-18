@@ -1,0 +1,11 @@
+For my final project I built a terminal‑based Snake game in C++. I chose this 
+project because Snake is a classic game that demonstrates programming concepts like data structures, collision detection, and user input. 
+It was simple enough to complete but still gave me a challenge and a chance to practice object‑oriented design  
+the game lets the player move the snake with the w,a,s,d keys. Food appears randomly, and eating it increases the 
+score and length of the snake. The game ends if the snake collides with a wall or itself. 
+I added features like a printed board that shows the snake and food, a move history, wall proximity warnings, and internal tests that 
+check for collisions and food placement before the game starts. If everything works, the program prints “All tests passed!” before beginning.
+Some parts were harder than expected, especially collision detection and making the board display clearly. Easier parts included using STL containers
+like  and , which made managing the snake and checking collisions straightforward. Once the main loop worked, adding features like score tracking was simple.
+I used AI mainly to check for errors and to suggest ideas for improvements, such as adding board rendering and internal tests. Overall, 
+this project taught me how to combine C++ structures with gameplay logic, and I’m proud of the result.
